@@ -7,3 +7,4 @@
 - Open a Finder file, a git diff, or the settings and keybindings files
 - Send text to a terminal card, and go to any card across workspaces
 - Save commands you send often and run one in any card
+- Join a host's canvas in a viewer window, from the hosts you joined before or a new one
